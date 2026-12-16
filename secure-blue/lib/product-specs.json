@@ -1,0 +1,272 @@
+{
+  "https://store.mcci.com/products/solenoid-valve-controller-uc51x": [
+    "Compatible with standard DC latching solenoids",
+    "OPEN/CLOSE control by mobile APP locally or commands remotely",
+    "One pulse water meter interface for flow monitoring",
+    "Transmission distance up to 11km with line of sight"
+  ],
+  "https://store.mcci.com/products/mini-leak-detection-sensor-ws303": [
+    "Detect the presence of conductive liquids using a small water probe",
+    "A replaceable built-in 590mAh battery with up to 5 years of life for a wire-free power supply",
+    "IP67 waterproof enclosure for harsh environment applications",
+    "Embedded with a buzzer for real-time alarming"
+  ],
+  "https://store.mcci.com/products/milesight-spot-leakage-detection-sensor-em300-sld": [
+    "Detect the presence of liquids by a small water probe and based on the conductive principle",
+    "Embedded with temperature and humidity sensors for environment monitoring",
+    "Ultra-wide-distance transmission up to line of sight of 10km",
+    "IP67 UV-resistant and waterproof enclosure for harsh environment applications"
+  ],
+  "https://store.mcci.com/products/milesight-zone-leakage-detection-sensor-em300-zld": [
+    "Detect the presence of liquids by a long cable and based on the conductive principle",
+    "Embedded with temperature and humidity sensors for environment monitoring",
+    "Ultra-wide-distance transmission up to line of sight of 10km",
+    "IP67 UV-resistant and waterproof enclosure for harsh environment applications"
+  ],
+  "https://store.mcci.com/products/membrane-leakage-detection-sensor-em300-mld": [],
+  "https://store.mcci.com/products/milesight-uc500-pp-series-pipe-pressure-sensor": [
+    "High precision and corrosion resistance",
+    "Ultra-wide-distance transmission up to line of sight of 10km",
+    "IP67 waterproof enclosure for harsh environment applications",
+    "Built-in 19000 mAh replaceable battery and work for 10 years without replacement"
+  ],
+  "https://store.mcci.com/products/milesight-environment-monitoring-sensor-em300-th": [
+    "Power supply- ER18505 Li-SOCL2 (battery: 4000 mAh or 8000 mAh)",
+    "Battery Life: 5 years for 4000 mAh and 10 years for 8000 mAh (10 min interval)",
+    "IP6x means that the EM300-TH is totally protected against the ingress of dust.",
+    "Embedded with Sensirion high-precision sensor chip"
+  ],
+  "https://store.mcci.com/products/milesight-temperature-humidity-sensor-em320-th": [
+    "Uses Sensirion high-precision sensor, capable of sensing subtle changes in temperature and humidity",
+    "IP67 waterproof enclosure with multi-level structure and sealing ring design enabling strong waterproof performance for harsh environments",
+    "Uses food-grade material’s enclosure, which is safe for contact with food or medicines",
+    "Ultra-low power consumption and standby with 5400 mAh built-in replaceable batteries, ensuring durable battery life"
+  ],
+  "https://store.mcci.com/products/milesight-em500-smtc-soil-conductivity-sensor": [
+    "High precision for multiple kinds of soil",
+    "Corrosion resistance and tough probe",
+    "Ultra-wide-distance transmission up to the line of sight of 10km",
+    "IP67 waterproof enclosure for harsh environment applications"
+  ],
+  "https://store.mcci.com/products/milesight-iot-weather-station-wts-series": [
+    "Multiple Sensors : Measures humidity, temperature, barometric pressure, wind speed, wind direction, and rainfall.",
+    "Durable Enclosure : Waterproof, UV-proof, and salt spray-resistant for harsh outdoor environments.",
+    "Solar Powered : High-power solar panel with rechargeable battery backup.",
+    "Data Storage : Stores over 19,000 historical records with retransmission support to ensure no data is missed."
+  ],
+  "https://store.mcci.com/products/milesight-lorawan-4g-iot-controller-uc300": [
+    "Analog Inputs: 6",
+    "Digital Inputs: 4",
+    "Digital Outputs: 2",
+    "RS232 port: 1"
+  ],
+  "https://store.mcci.com/products/milesight-uc500-series-iot-controller": [
+    "Versatile Connectivity: Easily connect with multiple wired sensors through GPIO, AI, RS232, and RS485 interfaces.",
+    "Long-Range Transmission: Supports transmission distances up to 11 km with a line of sight.",
+    "Robust Design: IP67-rated waterproof case and M12 connectors protect against water and dust in harsh environments.",
+    "Power Options: Solar-powered and built-in battery options are available for outdoor applications."
+  ],
+  "https://store.mcci.com/products/milesight-modbus-to-lorawan-iot-controller-uc100": [
+    "Modbus Support : Reads up to 16 Modbus registers and connects with up to 16 Modbus devices.",
+    "Long-Range Transmission : Ultra-wide-distance transmission up to 15 km line of sight.",
+    "Flexible Triggers and Actions : Multiple trigger conditions and actions for autonomous operation.",
+    "Device Stability : Embedded watchdog for reliable device performance."
+  ],
+  "https://store.mcci.com/products/milesight-solar-panel-acc-sopan-for-uc501": [
+    "Rated Power: 5W",
+    "Max Power: 10.12W / Max Current: 0.28A",
+    "Operating: -40°C ~ 85°C",
+    "Size: 245*185*17 mm"
+  ],
+  "https://store.mcci.com/products/milesight-ug65-semi-industrial-lorawan-gateway": [
+    "High-Performance Architecture: Quad-core industrial-grade CPU with large memory for reliable, high-throughput operation.",
+    "Multi-Backhaul Connectivity: Redundant backhaul options via Ethernet, Wi-Fi, and optional cellular (4G/3G) ensure continuous connectivity.",
+    "Secure Communications: Supports multiple VPN protocols including IPsec, OpenVPN, L2TP, PPTP, and DMVPN for secure data transmission.",
+    "Developer-Friendly: Includes an embedded Python SDK and Node-RED for rapid prototyping and custom application development."
+  ],
+  "https://store.mcci.com/products/milesight-outdoor-lorawan-gateway-ug67": [
+    "Quad-core industrial processor with big memory",
+    "Uses the Semtech SX1302 chip, handling a higher amount of traffic with lower consumption",
+    "8 half/full-duplex LoRa channels",
+    "IP67 waterproof enclosure and industrial design for applications in harsh environments"
+  ],
+  "https://store.mcci.com/products/milesight-industrial-lorawan-gateway-ug56": [
+    "Industrial-Grade Design with Compact Size: Ensures durability and easy installation.",
+    "Multi-Connectivity Options: Stay Connected via Ethernet, cellular, and Wi-Fi",
+    "Gateway Fleet: Provides comprehensive networking solutions",
+    "Listen Before Talk (LBT): Maintains downlink data integrity"
+  ],
+  "https://store.mcci.com/products/advantech-wise-6610": [
+    "High-performance SX1302 chipset with improved packet processing speed",
+    "Embedded LoRaWAN Network Server (private & public deployment)",
+    "Supports up to 500 LoRaWAN nodes",
+    "Compatible with: The Things Network"
+  ],
+  "https://store.mcci.com/products/milesight-ga01": [
+    "FNN600 and FNN1300 - For UG65/UG67",
+    "FSN600 and FSN1300 - For UG56",
+    "Part Number: FNN600",
+    "Height: 600 mm"
+  ],
+  "https://store.mcci.com/products/nexelec-k987gl": [
+    "85 dB audible alarm: Powerful alarm at 10 ft (3 m) to quickly warn occupants when gas is detected.",
+    "Test/control button: Integrated button allows occupants to verify the detector is functioning correctly at any time.",
+    "Compact wall-mount design: Simple installation near gas sources. Mounting screws and wall anchors included.",
+    "Natural gas safety in single-family homes and apartments with gas appliances"
+  ],
+  "https://store.mcci.com/products/residential-gas-detector-gs101-1": [
+    "Built-in semiconductor gas detection sensor with 5-year-long life expectancy and no calibration needed",
+    "High sensitivity gas leak detection and support 8% LEL alarm threshold",
+    "Equipped with buzzer and light indicators to indicate the device powered, faulty, alarmed, and invalid status",
+    "Equipped with a test button to test the device’s normal or abnormal status"
+  ],
+  "https://store.mcci.com/products/milesight-uc500-swl-submersible-water-level-sensor": [
+    "Stainless probe with corrosion resistance",
+    "Ultra-wide-distance transmission up to line of sight of 10km",
+    "IP67 waterproof enclosure for harsh environment applications",
+    "Built-in 19000 mAh replaceable battery and work for 10 years without replacement"
+  ],
+  "https://store.mcci.com/products/milesight-l010-4846w": [
+    "Submersible Design: Designed to operate fully submerged for continuous level monitoring",
+    "High Accuracy Measurement: ±0.5% FS accuracy ensures reliable data",
+    "Wide Measurement Range: Supports up to 10 meters depth (L010 model)",
+    "Stainless Steel Probe: Corrosion-resistant material for long-term durability"
+  ],
+  "https://store.mcci.com/products/milesight-radar-distance-level-sensor-em410-rdl": [],
+  "https://store.mcci.com/products/milesight-em411-rdl": [
+    "8° narrow radar beam angle focuses precisely on target fluid for high-accuracy level measurement",
+    "Wide measuring range from 0.3 m to 12 m with a minimal blind zone",
+    "Unaffected by dust, condensate, temperature changes, or acoustic noise",
+    "Non-invasive liquid level monitoring , suitable for hazardous and non-hazardous liquids"
+  ],
+  "https://store.mcci.com/products/milesight-em500-udl-ultrasonic-distance-level-sensor": [
+    "Object distance or level detection without touch",
+    "Ultra-wide-distance transmission up to the line of sight of 10km",
+    "IP67 waterproof enclosure for harsh environment applications",
+    "Built-in 19000 mAh replaceable battery and work for 10 years without replacement"
+  ],
+  "https://store.mcci.com/products/milesight-ultrasonic-distance-sensor-em310-udl": [
+    "3-450 cm wide measuring range with a short blind zone",
+    "Easy to install, suitable for various types of waste bins or containers",
+    "Built-in 3-axis accelerometer sensor to monitor device tilt status",
+    "IP67 waterproof and salt spray resistant enclosure for outdoor applications and easy to clean"
+  ],
+  "https://store.mcci.com/products/smart-fill-level-monitoring-sensor-ws201": [
+    "High-focusing detection ranges from 1 to 55 cm with great accuracy based on Time-of-Flight technology",
+    "Non-contact detection with wireless deployment",
+    "Allow reporting the remaining amount by percentage with pre-set alarm thresholds",
+    "Ultra-low power consumption with standby mode, ensuring a durable battery life"
+  ],
+  "https://store.mcci.com/products/milesight-pulse-counter-em300-di": [
+    "Flexible counting configuration to enable, stop, and clear accumulated values",
+    "Support digital filtering that filters interference signals to ensure more accurate counters",
+    "Embedded with temperature and humidity sensors for environment monitoring",
+    "IP67 waterproof enclosure for harsh environment applications"
+  ],
+  "https://store.mcci.com/products/milesight-capacitive-level-sensor-em300-cl": [
+    "High sensitivity real-time liquid level status monitoring with high stability and timely alarms",
+    "Strong anti-interference ability and high accuracy based on an electrode pad with 2 electrode plates",
+    "Non-contact liquid level detection for hygiene purposes",
+    "Minimalist and lightweight electrode pad design for convenient installation"
+  ],
+  "https://store.mcci.com/products/advantech-wise-2410": [
+    "LoRaWAN wireless connectivity for long-range, low-power communication",
+    "Built-in 3-axis accelerometer and temperature sensor",
+    "On-board edge computing for vibration analysis",
+    "Calculates key parameters: VRMS, ARMS, Peak"
+  ],
+  "https://store.mcci.com/products/milesight-smart-current-transformer": [
+    "Report the RMS current and accumulated current data by minutes.",
+    "High measuring accuracy with a sampling frequency of up to 3.3 kHz.",
+    "Self-powered, free from batteries or external wires.",
+    "Utilize a sampling rate of up to 1s for real-time monitoring and quick alarm response."
+  ],
+  "https://store.mcci.com/products/milesight-ct3xx": [
+    "High Accuracy: Sampling frequency up to 3.3kHz with a measurement accuracy of ±1%, resolution of 1mA.",
+    "Self-Powered: Operates using the induced current from the measured wire, removing reliance on external power sources or batteries.",
+    "Non-Invasive Installation: Clamp-on design allows tool-free setup, avoiding power shutdowns and circuit modification.",
+    "Temperature Monitoring: Supports external NTC wire temperature sensor for cable temperature measurement, with an accuracy of ±1%."
+  ],
+  "https://store.mcci.com/products/milesight-cth01": [
+    "12-Channel Energy Monitoring: Supports 12 single-phase circuits or 4 three-phase systems",
+    "Advanced Power Analytics: Measures active, reactive, and apparent power, energy consumption, power factor, and THD",
+    "Non-Invasive Installation: Split-core CTs and magnetic voltage probes allow installation without power shutdown",
+    "High Accuracy Measurement: ±1% accuracy with sampling frequency up to 6-8 kHz"
+  ],
+  "https://store.mcci.com/products/milesight-uc500-pt100-industrial-temperature-sensor": [
+    "Durable Construction: Corrosion-resistant cable and customizable probe options.",
+    "High Precision: 3-wire connections for accurate readings.",
+    "Ultra-Wide-Range Transmission: Up to 10km line of sight.",
+    "Robust Protection: IP67 waterproof enclosure for harsh environments."
+  ],
+  "https://store.mcci.com/products/milesight-tilt-sensor-em320-tilt": [
+    "Built-in MEMS accelerometer sensor to measure the 3-axis angles of any objects",
+    "Flexible threshold condition settings, suitable for different kinds of applications",
+    "Easy to install, suitable for various types of objects as trees, poles, grounds,",
+    "IP67 waterproof enclosure for outdoor applications"
+  ],
+  "https://store.mcci.com/products/milesight-tilt-sensor-em310-tilt": [
+    "Built-in MEMS accelerometer sensor to measure the 3-axis angles of any objects",
+    "Flexible threshold condition settings, suitable for different kinds of applications",
+    "Easy to install, suitable for various types of objects as trees, poles, grounds,",
+    "IP67 waterproof enclosure for outdoor applications and easy to clean"
+  ],
+  "https://store.mcci.com/products/ultra-low-power-solar-lorawan-gateway-sg50": [
+    "Fast deployment with the all-in-one design and standard accessories",
+    "Built-in rechargeable batteries & accessorial solar panel for wireless usage",
+    "Support cellular for backhaul network enabling independent networking",
+    "Equip with high-efficient power management design prolonging its battery life up to 4 days"
+  ],
+  "https://store.mcci.com/products/milesight-s100b96": [
+    "Generates and supplies electricity for cameras",
+    "Wall-mount and pole-mount brackets included by default",
+    "Weight: 16kg",
+    "Dimensions: 765 x 630 x 112.5 mm (825 x 690 x 140 mm with package)"
+  ],
+  "https://store.mcci.com/products/milesight-sa100": [
+    "Expands solar energy receiving area for higher conversion efficiency",
+    "Includes 100W solar panel and mounting bracket",
+    "Weight: 15kg",
+    "Packaging dimensions: 825 x 690 x 140 mm"
+  ],
+  "https://store.mcci.com/products/milesight-bj-n": [
+    "Simplifies installation of solar-powered systems",
+    "Strong and durable construction",
+    "Weight: 3.5kg",
+    "Dimensions: 220 x 217.5 x 30 mm"
+  ],
+  "https://store.mcci.com/products/solar-panel-s45": [
+    "Maximum Power Pmax(W) - 45W",
+    "Open Circuit Voltage Voc - 18.44V",
+    "Short- Circuit Current Isc - 3.01A",
+    "Voltage at Pmax Vmp - 15.93V"
+  ],
+  "https://store.mcci.com/products/milesight-gw01": [
+    "Waterproof and dust-resistant design",
+    "Customizable to suit various project needs",
+    "Robust and durable construction",
+    "Easy installation and secure enclosure"
+  ],
+  "https://store.mcci.com/products/advantech-1760002647-01": [
+    "3.6V lithium (Li-SOCl₂) battery chemistry",
+    "High capacity: 2500 mAh (ER14505 / 14 × 50.5 mm)",
+    "Designed for low-power IoT and LPWAN devices",
+    "Long shelf life and stable discharge performance"
+  ],
+  "https://store.mcci.com/products/milesight-4g-solar-powered-security-camera-all-in-one-security-kit": [
+    "Image Sensor: 1/2.8″ Progressive Scan CMOS",
+    "Min. Illumination: Color: 0.005 Lux @F1.6; B/W: 0 Lux with IR",
+    "Wide Dynamic Range (WDR): 120dB for clear images in challenging lighting",
+    "IR Night Vision: Up to 20 m (65.6 ft)"
+  ],
+  "https://store.mcci.com/products/milesight-smart-restroom-ibox-kit": [
+    "Smart Restroom Kit Datasheet",
+    "Smart Restroom Kit User Guide"
+  ],
+  "https://store.mcci.com/products/milesight-wt401": [
+    "WT401: 2.7-inch e-ink display; PIR occupancy sensor, up to 6 meters, 120° horizontal and 90° vertical.",
+    "Wire-free split design for quick installs and retrofits without rewiring.",
+    "2.7-inch e-ink display, clear in daylight with very low power draw; backlit on the WT401-Flat-FL.",
+    "Built-in temperature, humidity, and PIR occupancy sensors for occupancy-based energy saving."
+  ]
+}
