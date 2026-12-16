@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowRight } from "lucide-react";
+import { ArrowLeft, ArrowRight, FileText } from "lucide-react";
 import { products, getProduct, noBrand } from "@/lib/products";
+import type { Block } from "@/lib/products";
 import ProductView from "@/components/ProductView";
 
 export function generateStaticParams() {
@@ -14,12 +15,38 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return { title: p ? `${p.displayName} | SECURE Blue` : "Product | SECURE Blue" };
 }
 
+const DOC_LABEL =
+  /^\s*(technical\s+documents?|datasheets?|data\s+sheets?|user\s+guides?|user\s+manuals?|quick\s+start(\s+guide)?|communication\s+protocols?|downloads?|resources?|documents?)\s*:?\s*$/i;
+
+function stripDocs(blocks: Block[]): Block[] {
+  const out: Block[] = [];
+  let skipping = false;
+  for (const b of blocks) {
+    if (b.t === "h") {
+      skipping = DOC_LABEL.test(b.text);
+      if (skipping) continue;
+    }
+    if (skipping) continue;
+    if (b.t === "p" && DOC_LABEL.test(b.text)) continue;
+    if (b.t === "ul") {
+      const items = b.items.filter((it) => !DOC_LABEL.test(it));
+      if (!items.length) continue;
+      out.push({ t: "ul", items });
+      continue;
+    }
+    out.push(b);
+  }
+  return out;
+}
+
 export default async function ProductPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const p = getProduct(slug);
   if (!p) notFound();
 
   const related = products.filter((r) => r.line === p.line && r.slug !== p.slug).slice(0, 3);
+  const content = stripDocs(p.content);
+  const docs = p.docs ?? [];
 
   return (
     <div className="min-h-screen bg-zinc-950 text-zinc-50 font-sans selection:bg-zinc-800">
@@ -33,11 +60,30 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
 
         <ProductView p={p} />
 
-        {p.content.length > 0 && (
+        {docs.length > 0 && (
+          <div className="mt-20 border-t border-zinc-900 pt-10 max-w-4xl">
+            <span className="font-mono text-xs tracking-widest text-zinc-500 uppercase">Technical Documents</span>
+            <div className="mt-6 flex flex-wrap gap-3">
+              {docs.map((d) => (
+                <a
+                  key={d.url}
+                  href={d.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 border border-zinc-800 bg-zinc-900/80 px-4 py-2 font-mono text-xs uppercase tracking-widest text-zinc-300 hover:border-blue-500/50 hover:text-blue-400 transition-colors"
+                >
+                  <FileText className="h-4 w-4" /> {noBrand(d.label)}
+                </a>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {content.length > 0 && (
           <div className="mt-20 border-t border-zinc-900 pt-10 max-w-4xl">
             <span className="font-mono text-xs tracking-widest text-zinc-500 uppercase">Product Details</span>
             <div className="mt-6 space-y-5">
-              {p.content.map((b, i) => {
+              {content.map((b, i) => {
                 if (b.t === "h")
                   return (
                     <h2 key={i} className="text-2xl font-black tracking-tight text-white pt-4">

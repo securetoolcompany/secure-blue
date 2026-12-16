@@ -260,6 +260,20 @@
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/uc51x-series-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/uc51x-series-user-guide-en.pdf"
+      },
+      {
+        "label": "Communication Protocol",
+        "url": "https://resource.milesight.com/milesight/iot/document/uc51x-series-communication-protocol-en.pdf"
+      }
     ]
   },
   "https://store.mcci.com/products/mini-leak-detection-sensor-ws303": {
@@ -455,6 +469,16 @@
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
+    ],
+    "docs": [
+      {
+        "label": "WS303 Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/ws303-datasheet-en.pdf"
+      },
+      {
+        "label": "WS303 User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/ws303-user-guide-en.pdf"
+      }
     ]
   },
   "https://store.mcci.com/products/milesight-spot-leakage-detection-sensor-em300-sld": {
@@ -622,6 +646,16 @@
       {
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
+      }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/em300-sld-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/em300-series-user-guide-en.pdf"
       }
     ]
   },
@@ -844,6 +878,16 @@
       {
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
+      }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/em300-zld-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/em300-series-user-guide-en.pdf"
       }
     ]
   },
@@ -1083,6 +1127,16 @@
       {
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
+      }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/em500-pp-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/em500-series-user-guide-en.pdf"
       }
     ]
   },
@@ -1402,6 +1456,16 @@
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/em300-th-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/em300-series-user-guide-en.pdf"
+      }
     ]
   },
   "https://store.mcci.com/products/milesight-temperature-humidity-sensor-em320-th": {
@@ -1693,6 +1757,16 @@
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/em320-th-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/em320-th-user-guide-en.pdf"
+      }
     ]
   },
   "https://store.mcci.com/products/milesight-em500-smtc-soil-conductivity-sensor": {
@@ -1947,6 +2021,16 @@
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/em500-smtc-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/em500-series-user-guide-en.pdf"
+      }
     ]
   },
   "https://store.mcci.com/products/milesight-iot-weather-station-wts-series": {
@@ -2160,6 +2244,16 @@
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/wts-series-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/wts-series-user-guide-en.pdf"
+      }
     ]
   },
   "https://store.mcci.com/products/milesight-lorawan-4g-iot-controller-uc300": {
@@ -2371,6 +2465,16 @@
       {
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
+      }
+    ],
+    "docs": [
+      {
+        "label": "UC300 IoT Controller Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/uc300-datasheet-en.pdf"
+      },
+      {
+        "label": "UC300 IoT Controller User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/uc300-user-guide-en.pdf"
       }
     ]
   },
@@ -2661,6 +2765,16 @@
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/uc50x-series-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/uc50x-series-user-guide-en.pdf"
+      }
     ]
   },
   "https://store.mcci.com/products/milesight-modbus-to-lorawan-iot-controller-uc100": {
@@ -2832,6 +2946,20 @@
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/uc100-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/uc100-user-guide-en.pdf"
+      },
+      {
+        "label": "User Guide (EA)",
+        "url": "https://resource.milesight.com/milesight/iot/document/uc100-ea-user-guide-en.pdf"
+      }
     ]
   },
   "https://store.mcci.com/products/milesight-solar-panel-acc-sopan-for-uc501": {
@@ -2874,7 +3002,8 @@
           "Weight: 0.6kg"
         ]
       }
-    ]
+    ],
+    "docs": []
   },
   "https://store.mcci.com/products/milesight-ug65-semi-industrial-lorawan-gateway": {
     "vendor": "Milesight",
@@ -3081,6 +3210,16 @@
       {
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
+      }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/ug65-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/ug65-user-guide-en.pdf"
       }
     ]
   },
@@ -3378,6 +3517,16 @@
       {
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
+      }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/ug67-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/ug67-user-guide-en.pdf"
       }
     ]
   },
@@ -3727,6 +3876,16 @@
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/ug56-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/ug56-user-guide-en.pdf"
+      }
     ]
   },
   "https://store.mcci.com/products/advantech-wise-6610": {
@@ -3951,6 +4110,12 @@
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://advdownload.advantech.com/productfile/PIS/WISE-6610%20V2/file/WISE-6610-V2_DS(092625)20250926180214.pdf"
+      }
     ]
   },
   "https://store.mcci.com/products/milesight-ga01": {
@@ -4116,7 +4281,8 @@
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
-    ]
+    ],
+    "docs": []
   },
   "https://store.mcci.com/products/nexelec-k987gl": {
     "vendor": "Nexelec",
@@ -4316,6 +4482,12 @@
         "t": "h",
         "text": "MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://support.nexelec.fr/helpdesk/attachments/80590295255"
+      }
     ]
   },
   "https://store.mcci.com/products/residential-gas-detector-gs101-1": {
@@ -4425,6 +4597,16 @@
       {
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
+      }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/gs101-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/gs101-user-guide-en.pdf"
       }
     ]
   },
@@ -4753,6 +4935,16 @@
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/em500-swl-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/em500-series-user-guide-en.pdf"
+      }
     ]
   },
   "https://store.mcci.com/products/milesight-l010-4846w": {
@@ -4840,7 +5032,8 @@
         "t": "h",
         "text": "MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
-    ]
+    ],
+    "docs": []
   },
   "https://store.mcci.com/products/milesight-em411-rdl": {
     "vendor": "Milesight",
@@ -5118,6 +5311,16 @@
       {
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
+      }
+    ],
+    "docs": [
+      {
+        "label": "EM41x-RDL Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/em41x-rdl-datasheet-en.pdf"
+      },
+      {
+        "label": "EM41x-RDL (LoRaWAN) User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/em41x-rdl-lora-user-guide-en.pdf"
       }
     ]
   },
@@ -5511,6 +5714,16 @@
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/em500-udl-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/em500-series-user-guide-en.pdf"
+      }
     ]
   },
   "https://store.mcci.com/products/milesight-ultrasonic-distance-sensor-em310-udl": {
@@ -5725,6 +5938,16 @@
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/em310-udl-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/em310-udl-user-guide-en.pdf"
+      }
     ]
   },
   "https://store.mcci.com/products/smart-fill-level-monitoring-sensor-ws201": {
@@ -5937,6 +6160,16 @@
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
+    ],
+    "docs": [
+      {
+        "label": "WS201 Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/ws201-datasheet-en.pdf"
+      },
+      {
+        "label": "WS201 User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/ws201-user-guide-en.pdf"
+      }
     ]
   },
   "https://store.mcci.com/products/milesight-pulse-counter-em300-di": {
@@ -6103,6 +6336,16 @@
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/em300-di-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/em300-series-user-guide-en.pdf"
+      }
     ]
   },
   "https://store.mcci.com/products/milesight-capacitive-level-sensor-em300-cl": {
@@ -6266,6 +6509,16 @@
       {
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
+      }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/em300-cl-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/em300-series-user-guide-en.pdf"
       }
     ]
   },
@@ -6517,6 +6770,20 @@
       {
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
+      }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://advdownload.advantech.com/productfile/PIS/WISE-2410/file/WISE-2410_DS(102324)20241023133301.pdf"
+      },
+      {
+        "label": "Startup Manual",
+        "url": "https://downloadt.advantech.com/download/downloadsr.aspx?File_Id=1-230LXBA"
+      },
+      {
+        "label": "User Manual",
+        "url": "https://downloadt.advantech.com/download/downloadsr.aspx?File_Id=1-1ZFBJAP"
       }
     ]
   },
@@ -6903,6 +7170,16 @@
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/ct10x-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/ct10x-user-guide-en.pdf"
+      }
     ]
   },
   "https://store.mcci.com/products/milesight-ct3xx": {
@@ -7106,6 +7383,16 @@
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/ct3xx-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/ct3xx-user-guide-en.pdf"
+      }
     ]
   },
   "https://store.mcci.com/products/milesight-cth01": {
@@ -7280,6 +7567,16 @@
       {
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
+      }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/cth01-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/cth01-user-guide-en.pdf"
       }
     ]
   },
@@ -7648,6 +7945,16 @@
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/em500-pt100-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/em500-series-user-guide-en.pdf"
+      }
     ]
   },
   "https://store.mcci.com/products/milesight-tilt-sensor-em320-tilt": {
@@ -7854,6 +8161,16 @@
       {
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
+      }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/em320-tilt-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/em320-tilt-user-guide-en.pdf"
       }
     ]
   },
@@ -8064,6 +8381,16 @@
       {
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
+      }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/em310-tilt-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/em310-tilt-user-guide-en.pdf"
       }
     ]
   },
@@ -8332,6 +8659,16 @@
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/sg50-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/sg50-user-guide-en.pdf"
+      }
     ]
   },
   "https://store.mcci.com/products/milesight-s100b96": {
@@ -8394,7 +8731,8 @@
         "t": "h",
         "text": "MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
-    ]
+    ],
+    "docs": []
   },
   "https://store.mcci.com/products/milesight-sa100": {
     "vendor": "Milesight",
@@ -8454,7 +8792,8 @@
         "t": "h",
         "text": "MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
-    ]
+    ],
+    "docs": []
   },
   "https://store.mcci.com/products/milesight-bj-n": {
     "vendor": "Milesight",
@@ -8514,7 +8853,8 @@
         "t": "h",
         "text": "MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
-    ]
+    ],
+    "docs": []
   },
   "https://store.mcci.com/products/solar-panel-s45": {
     "vendor": "Milesight",
@@ -8572,6 +8912,12 @@
         "items": [
           "DataSheet"
         ]
+      }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/security/document/datasheet/accessories/milesight-solar-panel-modules-datasheet-en.pdf"
       }
     ]
   },
@@ -8633,7 +8979,8 @@
         "t": "h",
         "text": "MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
-    ]
+    ],
+    "docs": []
   },
   "https://store.mcci.com/products/advantech-1760002647-01": {
     "vendor": "Advantech",
@@ -8747,7 +9094,8 @@
         "t": "h",
         "text": "MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
-    ]
+    ],
+    "docs": []
   },
   "https://store.mcci.com/products/milesight-4g-solar-powered-security-camera-all-in-one-security-kit": {
     "vendor": "Milesight",
@@ -8903,6 +9251,16 @@
         "t": "h",
         "text": "MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
       }
+    ],
+    "docs": [
+      {
+        "label": "4G Solar-powered Security Camera (All-in-one Security Kit) Datasheet",
+        "url": "https://resource.milesight.com/milesight/security/document/datasheet/ipc/milesight-4g-solar-powered-security-camera-kit-lite-version-datasheet-en.pdf"
+      },
+      {
+        "label": "4G Solar-powered Security Camera (All-in-one Security Kit) User Manual",
+        "url": "https://resource.milesight.com/milesight/security/document/user-manual/ipc/milesight-4g-solar-powered-security-camera-user-manual-en.pdf"
+      }
     ]
   },
   "https://store.mcci.com/products/milesight-smart-restroom-ibox-kit": {
@@ -9009,6 +9367,16 @@
       {
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
+      }
+    ],
+    "docs": [
+      {
+        "label": "Smart Restroom Kit Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/ibox-kit/smart-restroom-kit-datasheet-en.pdf"
+      },
+      {
+        "label": "Smart Restroom Kit User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/ibox-kit/quick-start-guide-en.pdf"
       }
     ]
   },
@@ -9226,6 +9594,16 @@
       {
         "t": "h",
         "text": "LoRa is a registered trademark of Semtech Corporation. LoRaWAN is a trademark of the LoRa Alliance. USB-C is a registered trademark of USB Implementers Forum. MCCI and MCCI Catena are registered trademarks of MCCI Corporation. All other trademarks are the property of their respective owners."
+      }
+    ],
+    "docs": [
+      {
+        "label": "Datasheet",
+        "url": "https://resource.milesight.com/milesight/iot/document/wt401-datasheet-en.pdf"
+      },
+      {
+        "label": "User Guide",
+        "url": "https://resource.milesight.com/milesight/iot/document/wt401-user-guide-en.pdf"
       }
     ]
   }

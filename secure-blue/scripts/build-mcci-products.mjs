@@ -25,6 +25,30 @@ const txt = (s) =>
     .replace(/\s+/g, " ")
     .trim();
 
+const DOC_RE = /data\s*sheet|user\s*guide|user\s*manual|startup\s*manual|quick\s*start|communication\s*protocol/i;
+
+function docs(html) {
+  const out = [];
+  const seen = new Set();
+  const re = /<a\s[^>]*href\s*=\s*["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
+  let m;
+  while ((m = re.exec(html || ""))) {
+    const href = m[1].replace(/&amp;/g, "&").trim();
+    if (!/^https?:\/\//i.test(href)) continue;
+    if (/store\.mcci\.com|mcci\.com/i.test(href)) continue;
+    const label = txt(m[2])
+      .replace(/data\s*sheet/i, "Datasheet")
+      .replace(/user\s*guide/i, "User Guide")
+      .replace(/user\s*manual/i, "User Manual");
+    if (!label || !DOC_RE.test(label)) continue;
+    const url = href.replace(/^http:\/\//i, "https://");
+    if (seen.has(url)) continue;
+    seen.add(url);
+    out.push({ label, url });
+  }
+  return out;
+}
+
 function blocks(html) {
   const out = [];
   const re = /<(h[1-6]|p|ul|ol|table)\b[^>]*>([\s\S]*?)<\/\1>/gi;
@@ -103,6 +127,8 @@ for (const [url, { js, json }] of Object.entries(raw)) {
     ),
   ];
 
+  const html = j?.description || p?.body_html || "";
+
   out[url] = {
     vendor: j?.vendor || p?.vendor || "",
     productType: j?.type || p?.product_type || "",
@@ -110,13 +136,15 @@ for (const [url, { js, json }] of Object.entries(raw)) {
     options,
     variants,
     gallery,
-    content: blocks(j?.description || p?.body_html || ""),
+    content: blocks(html),
+    docs: docs(html),
   };
 
   const min = Math.min(...variants.map((v) => v.price));
   if (sheet[url] != null && Math.abs(min - sheet[url]) > 0.01)
     console.log(`PRICE DIFF  sheet $${sheet[url]}  ->  new from $${min}  ${url}`);
   if (variants.length > 1) console.log(`VARIANTS ${variants.length}  ${url}`);
+  console.log(`DOCS ${out[url].docs.length}  ${url}`);
 }
 
 fs.writeFileSync("lib/mcci-products.json", JSON.stringify(out, null, 2));

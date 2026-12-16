@@ -26,6 +26,7 @@ type McciEntry = {
   variants: Variant[];
   gallery: string[];
   content: Block[];
+	docs?: { label: string; url: string }[];
 };
 
 export type Product = {
@@ -45,6 +46,7 @@ export type Product = {
   options: { name: string; values: string[] }[];
   variants: Variant[];
   content: Block[];
+  docs: { label: string; url: string }[];
 };
 
 type Row = [string, string, string, number, string | null, boolean?];
@@ -149,6 +151,7 @@ export const products: Product[] = rows.map(
       options: m?.options ?? [],
       variants,
       content: m?.content ?? [],
+		  docs: m?.docs ?? [],
     };
   }
 );
