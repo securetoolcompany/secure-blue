@@ -75,15 +75,18 @@ export default function ProductsPage() {
             className="px-8 py-4 flex flex-col sm:flex-row gap-4 sm:gap-0 items-start sm:items-center justify-between cursor-pointer group hover:bg-zinc-900/50 transition-colors"
             onClick={() => setIsFiltersOpen(!isFiltersOpen)}
           >
-            <div className="flex items-center gap-3 text-zinc-400 group-hover:text-white transition-colors">
-              <Filter className="h-4 w-4" />
-              <span className="font-mono text-xs uppercase tracking-widest font-bold">Search Products</span>
-              {activeFiltersCount > 0 && (
-                <span className="bg-blue-500/20 text-blue-400 px-2 py-0.5 rounded font-mono text-[10px]">
-                  {activeFiltersCount} ACTIVE
-                </span>
-              )}
-            </div>
+            <div className="flex items-center gap-3 text-zinc-300 group-hover:text-white transition-colors">
+							<Filter className="h-4 w-4" />
+							<span className="font-mono text-xs uppercase tracking-widest font-bold">Filter Products</span>
+							{activeFiltersCount > 0 && (
+									<span className="bg-blue-500/20 text-blue-400 px-2 py-0.5 rounded font-mono text-[10px]">
+									{activeFiltersCount} ACTIVE
+									</span>
+							)}
+							<span className="flex items-center gap-1 border border-zinc-700 group-hover:border-blue-500 px-2 py-1 font-mono text-[10px] uppercase tracking-widest text-zinc-400 group-hover:text-blue-400 transition-colors">
+									{isFiltersOpen ? "Hide" : "Show"}
+							</span>
+						</div>
 
             <div className="flex items-center gap-4 w-full sm:w-auto">
               <div
